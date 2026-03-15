@@ -1,0 +1,58 @@
+Job Title: Software Engineer, University Graduate (Entry-Level)
+Location: Multiple Locations, India
+Job Type: Full-Time
+Team: Software Engineering
+
+About the Role
+As a Software Engineer at Google, you will work on complex, large-scale computing challenges that impact billions of users around the world. From enhancing the reliability of our infrastructure to developing innovative products, you will contribute to solutions that push the boundaries of technology. This role is designed for recent graduates who are passionate about software development and eager to grow in a world-class engineering environment.
+
+Responsibilities
+Design, develop, test, deploy, maintain, and improve software systems and applications.
+
+Collaborate with cross-functional teams including product managers, UX designers, and fellow engineers to deliver high-impact solutions.
+
+Participate in code reviews to maintain code quality, consistency, and performance.
+
+Write clear, maintainable, and well-documented code.
+
+Analyze and optimize existing systems for scalability and performance.
+
+Continuously learn and apply new technologies, tools, and best practices to enhance productivity and innovation.
+
+Minimum Qualifications
+Bachelor’s degree in Computer Science, Computer Engineering, or a related technical field.
+
+Strong foundation in data structures, algorithms, and object-oriented programming.
+
+Proficiency in at least one programming language such as Java, C++, Python, or Go.
+
+Solid understanding of software development fundamentals and problem-solving techniques.
+
+Ability to communicate technical concepts clearly and effectively.
+
+Preferred Qualifications
+Internship or academic project experience in software development.
+
+Knowledge of distributed systems, web technologies, or mobile app development.
+
+Familiarity with version control systems (e.g., Git), software testing methodologies, and CI/CD pipelines.
+
+Demonstrated ability to work independently and in a collaborative team environment.
+
+Participation in competitive programming, open-source contributions, or research work.
+
+Why Join Google
+Work alongside world-class engineers solving real-world problems at scale.
+
+Access to cutting-edge technologies and global infrastructure.
+
+Inclusive, innovative, and collaborative workplace culture.
+
+Mentorship, training programs, and career growth opportunities.
+
+Competitive compensation, benefits, and wellness programs.
+
+Application Process
+Submit your resume along with academic transcripts and any relevant project or internship portfolios. Shortlisted candidates will be invited for an online assessment followed by technical interviews.
+
+Google is proud to be an equal opportunity workplace. We are committed to building a diverse team and fostering an inclusive environment.
